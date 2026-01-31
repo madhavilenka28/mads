@@ -1,0 +1,35 @@
+DESCRIPTION  OF MOVIE RATING ANALYSIS AND INSIGHT ANALYSIS
+
+STEP1:Loading and exploring the data set
+*using pandas, read_csv() we can load the dataset into our python file
+*df.head(), which shows first 5 rows of the dataset
+  df.head(10),shows first 10 rows of the dataset
+*df.shape gives total number of rows and columns
+*df.dtypes gives data types of the each column
+*df.isnull().sum()  counts missing values in each column
+
+STEP2:Data Cleaning
+*is used to remove extra spaces from columns to avoid errors
+*it includes keeping columns that are required for analysis
+*removing rows with too many missing values
+*I filled missing numerical values with avg value and text values with "unknown"
+*in this way we clean and ready the dataset for analysis
+
+STEP3:Creating Target Label
+*creating new column Label for classification
+1 for high rated movies()(if rating>=7) 
+0 for low rated movies() (if rating<7)
+*this creates target variable for model building
+
+STEP4:Feature Engineering
+*Feature(x) ->numeric columns that affect movies rating
+     ex:Runtime,Votes,Revenue,Metascore
+*Target(y) ->binary label(high or low rated)
+*these features are ready to be used by a machine learning model
+
+STEP5
+*This plot shows the distribution of movie genres for:
+*High Rated movies (Label = 1)
+*Low Rated movies (Label = 0)
+*Genres like Drama and Action have more high-rated movies.
+*Genre plays an important role in influencing movie ratings
